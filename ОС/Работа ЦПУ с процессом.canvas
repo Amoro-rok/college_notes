@@ -1,0 +1,21 @@
+{
+	"nodes":[
+		{"id":"d878bfa53deede90","x":-756,"y":252,"width":336,"height":268,"type":"group","label":"очередь"},
+		{"id":"87d7f65260f5288d","x":-227,"y":-207,"width":250,"height":60,"type":"text","text":"Выполнение"},
+		{"id":"6ba2410debba4bbe","x":80,"y":-40,"width":250,"height":60,"type":"text","text":"Блокировка"},
+		{"id":"1dd308b06f8a5e51","x":4,"y":-328,"width":250,"height":60,"type":"text","text":"Завершение"},
+		{"id":"404d3fb93bf40458","x":220,"y":114,"width":250,"height":60,"type":"text","text":"ОС"},
+		{"id":"298a5e32b47ca5c1","x":-720,"y":280,"width":250,"height":60,"type":"text","text":""},
+		{"id":"da3201c5536215af","x":-720,"y":340,"width":250,"height":60,"type":"text","text":""},
+		{"id":"96554413e9cbe367","x":-720,"y":400,"width":250,"height":60,"type":"text","text":""},
+		{"id":"23cc27af38973aee","x":-477,"y":-40,"width":250,"height":60,"type":"text","text":"Готов"}
+	],
+	"edges":[
+		{"id":"bbbc8ed6cd129eb6","fromNode":"23cc27af38973aee","fromSide":"top","toNode":"87d7f65260f5288d","toSide":"left","label":"ОС"},
+		{"id":"a475b13a88eac96f","fromNode":"87d7f65260f5288d","fromSide":"bottom","toNode":"96554413e9cbe367","toSide":"right","label":"ОС\nпо истёкшему времени"},
+		{"id":"0301dcc65ab7ac69","fromNode":"87d7f65260f5288d","fromSide":"right","toNode":"6ba2410debba4bbe","toSide":"top","label":"Процесс"},
+		{"id":"c2b3219532ca1653","fromNode":"87d7f65260f5288d","fromSide":"top","toNode":"1dd308b06f8a5e51","toSide":"left"},
+		{"id":"19ed158cf5eb177e","fromNode":"6ba2410debba4bbe","fromSide":"bottom","toNode":"23cc27af38973aee","toSide":"bottom"},
+		{"id":"093cb79a420d3236","fromNode":"298a5e32b47ca5c1","fromSide":"right","toNode":"23cc27af38973aee","toSide":"left"}
+	]
+}

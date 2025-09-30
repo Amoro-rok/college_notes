@@ -1,0 +1,20 @@
+{
+	"nodes":[
+		{"id":"aeb2b6ce6b1dd9f6","type":"group","x":-315,"y":-135,"width":400,"height":400,"label":"Группа без названия"},
+		{"id":"81b98698b3f1de80","type":"group","x":200,"y":-135,"width":400,"height":400,"label":"Группа без названия"},
+		{"id":"9bf9debe12712a10","type":"group","x":200,"y":460,"width":400,"height":400,"label":"Группа без названия"},
+		{"id":"d34b6bd1e64c228a","type":"text","text":"Студент","x":-300,"y":-120,"width":250,"height":60},
+		{"id":"6091ccf571ecce56","type":"text","text":"№","x":-300,"y":-40,"width":250,"height":60},
+		{"id":"d3f5e19019ccb7b1","type":"text","text":"Сессия","x":220,"y":-120,"width":250,"height":60},
+		{"id":"2a19e7aaa6f98aeb","type":"text","text":"№* (FK)","x":220,"y":-40,"width":250,"height":60},
+		{"id":"bee41dec4a4169d9","type":"text","text":"Результат FK","x":220,"y":40,"width":250,"height":60},
+		{"id":"86103c22e35de727","type":"text","text":"Рез-т*","x":220,"y":480,"width":125,"height":60},
+		{"id":"f307a6c439b39f6a","type":"text","text":"%","x":460,"y":480,"width":125,"height":60},
+		{"id":"eb67bcc3d1dd9a07","type":"text","text":"5","x":220,"y":580,"width":99,"height":60},
+		{"id":"9164407b0ea7bba7","x":459,"y":580,"width":126,"height":60,"type":"text","text":"100"}
+	],
+	"edges":[
+		{"id":"ffc1ec8ce998db6a","fromNode":"6091ccf571ecce56","fromSide":"right","toNode":"2a19e7aaa6f98aeb","toSide":"left"},
+		{"id":"6de9709fd7d493d7","fromNode":"86103c22e35de727","fromSide":"left","toNode":"81b98698b3f1de80","toSide":"left"}
+	]
+}

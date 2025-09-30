@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"3e619c40f062401d","type":"text","text":"файл - сервер","x":-169,"y":-276,"width":250,"height":60},
+		{"id":"d4be86207c1860fa","type":"text","text":"СУБД","x":-435,"y":-133,"width":250,"height":60},
+		{"id":"fbe40e38c9d4aa6a","type":"text","text":"СУБД","x":81,"y":-133,"width":250,"height":60},
+		{"id":"80948eae1029c13c","type":"text","text":"рабочие станции","x":-169,"y":100,"width":250,"height":60},
+		{"id":"8b213a99ef759483","type":"text","text":"СУБД","x":-95,"y":-133,"width":103,"height":60}
+	],
+	"edges":[
+		{"id":"fadfba80d11ee449","fromNode":"fbe40e38c9d4aa6a","fromSide":"top","toNode":"3e619c40f062401d","toSide":"right"},
+		{"id":"22ad814f941dbb57","fromNode":"8b213a99ef759483","fromSide":"top","toNode":"3e619c40f062401d","toSide":"bottom"},
+		{"id":"892fd38c91076691","fromNode":"d4be86207c1860fa","fromSide":"top","toNode":"3e619c40f062401d","toSide":"left","label":"запрос"},
+		{"id":"04006372b4711e2c","fromNode":"80948eae1029c13c","fromSide":"left","toNode":"d4be86207c1860fa","toSide":"bottom"},
+		{"id":"faaad31d9a19278b","fromNode":"80948eae1029c13c","fromSide":"top","toNode":"8b213a99ef759483","toSide":"bottom"},
+		{"id":"7df4ac48ebfb8da1","fromNode":"80948eae1029c13c","fromSide":"right","toNode":"fbe40e38c9d4aa6a","toSide":"bottom"},
+		{"id":"5549fe31d25b67a9","fromNode":"3e619c40f062401d","fromSide":"left","toNode":"d4be86207c1860fa","toSide":"right","label":"файлы БД"}
+	]
+}

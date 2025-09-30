@@ -1,0 +1,18 @@
+{
+	"nodes":[
+		{"id":"8ea70ec27036eaa0","type":"text","text":"В1 Узел/предок","x":-360,"y":-260,"width":180,"height":60},
+		{"id":"e5aff762d3512bc7","type":"text","text":"В3","x":140,"y":-260,"width":103,"height":60},
+		{"id":"69f78ac4a6266379","type":"text","text":"В2","x":-119,"y":-260,"width":90,"height":60},
+		{"id":"105645e404c62e7b","type":"text","text":"A  Корень/Вершина","x":-119,"y":-440,"width":179,"height":60},
+		{"id":"a184f36f52ea7e78","type":"text","text":"С2","x":-280,"y":-130,"width":114,"height":60},
+		{"id":"e0117bffdae0f9a2","type":"text","text":"С1    Узел/потомок","x":-600,"y":-120,"width":220,"height":50}
+	],
+	"edges":[
+		{"id":"e2dbe0edaff74fc6","fromNode":"105645e404c62e7b","fromSide":"left","toNode":"8ea70ec27036eaa0","toSide":"top"},
+		{"id":"e6e8a9af57e2fd04","fromNode":"105645e404c62e7b","fromSide":"bottom","toNode":"69f78ac4a6266379","toSide":"top"},
+		{"id":"e22233f9d12f418b","fromNode":"105645e404c62e7b","fromSide":"right","toNode":"e5aff762d3512bc7","toSide":"top"},
+		{"id":"9620271c42947504","fromNode":"8ea70ec27036eaa0","fromSide":"bottom","toNode":"e0117bffdae0f9a2","toSide":"top"},
+		{"id":"fd717a90be47c53b","fromNode":"8ea70ec27036eaa0","fromSide":"bottom","toNode":"a184f36f52ea7e78","toSide":"top"},
+		{"id":"a487c83762a61942","fromNode":"e0117bffdae0f9a2","fromSide":"right","toNode":"a184f36f52ea7e78","toSide":"left","label":"X"}
+	]
+}

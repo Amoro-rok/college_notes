@@ -1,0 +1,11 @@
+{
+	"id": "latex-truth-table-generator",
+	"name": "Latex Truth Table Generator",
+	"version": "1.0.0",
+	"minAppVersion": "0.15.0",
+	"description": "Generates truth tables from latex expressions.",
+	"author": "BadPaddy",
+	"authorUrl": "https://github.com/BadPaddy",
+	"fundingUrl": "",
+	"isDesktopOnly": false
+}

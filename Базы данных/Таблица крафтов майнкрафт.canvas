@@ -1,0 +1,32 @@
+{
+	"nodes":[
+		{"id":"47564caa3ed9fd54","type":"text","text":"Яйцо","x":-520,"y":218,"width":250,"height":60},
+		{"id":"9dd5c2794038c9c5","type":"text","text":"Ведро молока","x":204,"y":218,"width":250,"height":60},
+		{"id":"5e155e65ccb1d8c1","x":520,"y":218,"width":250,"height":60,"type":"text","text":"Бумага"},
+		{"id":"9ac991bc77b6637a","type":"text","text":"Сахар","x":-145,"y":218,"width":250,"height":60},
+		{"id":"d6fdad76ef8aa40a","x":880,"y":218,"width":250,"height":60,"type":"text","text":"Кожа"},
+		{"id":"2947a57285db754c","x":145,"y":520,"width":250,"height":60,"type":"text","text":"Тростник"},
+		{"id":"eaff9ea353a705f8","x":-360,"y":520,"width":250,"height":60,"type":"text","text":"Курица"},
+		{"id":"c321c954b1c2d7a1","x":579,"y":520,"width":250,"height":60,"type":"text","text":"Корова"},
+		{"id":"d526d0ae353d94bb","type":"text","text":"Торт","x":-360,"y":-160,"width":250,"height":60},
+		{"id":"e67fda91f5749b1d","type":"text","text":"Тыквенный пирог","x":145,"y":-160,"width":250,"height":60},
+		{"id":"f67be1d14fb5d197","x":704,"y":-160,"width":250,"height":60,"type":"text","text":"Книга"},
+		{"id":"afd3ae546fd4276b","x":-821,"y":510,"width":250,"height":170,"type":"text","text":"1 уровень: источник ресурсов\nназвание, место обитания, живое/неживое"},
+		{"id":"f3b95657fd809535","x":-821,"y":-160,"width":250,"height":60,"type":"text","text":"3 уровень: Предметы\nНазвание, тип"},
+		{"id":"0d13f3c331e80c6b","x":-821,"y":218,"width":250,"height":60,"type":"text","text":"2 уровень: Ресурсы\nНазвание, источник, тип"}
+	],
+	"edges":[
+		{"id":"65599814141bf9b8","fromNode":"eaff9ea353a705f8","fromSide":"top","toNode":"47564caa3ed9fd54","toSide":"bottom"},
+		{"id":"9b709a22aae610c5","fromNode":"2947a57285db754c","fromSide":"top","toNode":"9ac991bc77b6637a","toSide":"bottom"},
+		{"id":"dc5756fd53170287","fromNode":"2947a57285db754c","fromSide":"top","toNode":"5e155e65ccb1d8c1","toSide":"bottom"},
+		{"id":"3a625fada035ad64","fromNode":"c321c954b1c2d7a1","fromSide":"top","toNode":"9dd5c2794038c9c5","toSide":"bottom"},
+		{"id":"9c491b055e1b6873","fromNode":"c321c954b1c2d7a1","fromSide":"top","toNode":"d6fdad76ef8aa40a","toSide":"bottom"},
+		{"id":"2c15291a57652374","fromNode":"47564caa3ed9fd54","fromSide":"top","toNode":"d526d0ae353d94bb","toSide":"bottom"},
+		{"id":"80852936eae8dc08","fromNode":"9ac991bc77b6637a","fromSide":"top","toNode":"d526d0ae353d94bb","toSide":"bottom"},
+		{"id":"c05c78c2416688c2","fromNode":"9dd5c2794038c9c5","fromSide":"top","toNode":"d526d0ae353d94bb","toSide":"bottom"},
+		{"id":"8d784f9fe9336b30","fromNode":"47564caa3ed9fd54","fromSide":"top","toNode":"e67fda91f5749b1d","toSide":"bottom"},
+		{"id":"b237eae4425168ca","fromNode":"9ac991bc77b6637a","fromSide":"top","toNode":"e67fda91f5749b1d","toSide":"bottom"},
+		{"id":"016551eb5749592c","fromNode":"5e155e65ccb1d8c1","fromSide":"top","toNode":"f67be1d14fb5d197","toSide":"left"},
+		{"id":"571a9c91d4afe14c","fromNode":"d6fdad76ef8aa40a","fromSide":"top","toNode":"f67be1d14fb5d197","toSide":"right"}
+	]
+}

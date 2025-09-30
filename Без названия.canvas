@@ -1,0 +1,10 @@
+{
+	"nodes":[
+		{"id":"455c3c4f8f88c61c","x":-25,"y":-198,"width":400,"height":400,"type":"group","label":"Университет"},
+		{"id":"06b5eed22dae4d3b","x":-20,"y":-180,"width":250,"height":60,"type":"text","text":"Код образовательного учереждения"},
+		{"id":"e18dbbd27665f4d0","x":-20,"y":-120,"width":250,"height":60,"type":"text","text":"Название"},
+		{"id":"aaaa67fa654e76c2","x":-20,"y":-60,"width":250,"height":60,"type":"text","text":"ФИО Директора"},
+		{"id":"bd5c9fa50dc8df3f","x":-20,"y":0,"width":250,"height":60,"type":"text","text":"Список факультетов"}
+	],
+	"edges":[]
+}

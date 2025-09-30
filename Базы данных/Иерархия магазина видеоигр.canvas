@@ -1,0 +1,28 @@
+{
+	"nodes":[
+		{"id":"896247dbab23f4d4","type":"text","text":"Магазин","x":-200,"y":-713,"width":250,"height":60},
+		{"id":"c68e5b6d33191cc3","type":"text","text":"First Person Shooter","x":-535,"y":-573,"width":250,"height":60},
+		{"id":"278108f71e080470","type":"text","text":"Horror","x":-200,"y":-573,"width":250,"height":60},
+		{"id":"e6c9fcd9e43d4a2e","type":"text","text":"CS2","x":-600,"y":-360,"width":94,"height":60},
+		{"id":"d2b5a99dcca0995f","type":"text","text":"Amnesia","x":-262,"y":-360,"width":125,"height":60},
+		{"id":"0b7c30b56e86faac","type":"text","text":"Resident Evil","x":-30,"y":-360,"width":170,"height":60},
+		{"id":"dfc4a931ddcc0892","type":"text","text":"Название, издатель, идентфикационный номер","x":-880,"y":-360,"width":250,"height":100},
+		{"id":"33996ad15eeaaf56","type":"text","text":"Название жанра, идентификационный номер","x":-850,"y":-573,"width":250,"height":93},
+		{"id":"841e5c90503be3ca","type":"text","text":"Название, ФИО владельца, номер ИНН","x":-553,"y":-713,"width":250,"height":60},
+		{"id":"caeb75ba0168b16f","type":"text","text":"Sandbox","x":140,"y":-573,"width":250,"height":60},
+		{"id":"e6ef1bb0ea9fe19a","type":"text","text":"Minecraft","x":193,"y":-360,"width":145,"height":60},
+		{"id":"801228f6cdcc7752","type":"text","text":"Call of Duty","x":-485,"y":-360,"width":150,"height":60},
+		{"id":"ec00154dc6f268b5","type":"text","text":"Terraria","x":360,"y":-360,"width":120,"height":60}
+	],
+	"edges":[
+		{"id":"c47fb3abec7692bf","fromNode":"896247dbab23f4d4","fromSide":"bottom","toNode":"c68e5b6d33191cc3","toSide":"top"},
+		{"id":"884299a673c8ab64","fromNode":"896247dbab23f4d4","fromSide":"bottom","toNode":"278108f71e080470","toSide":"top"},
+		{"id":"bb434f82a572ba6a","fromNode":"896247dbab23f4d4","fromSide":"bottom","toNode":"caeb75ba0168b16f","toSide":"top"},
+		{"id":"4d1a36bbdc7f04ad","fromNode":"c68e5b6d33191cc3","fromSide":"bottom","toNode":"e6c9fcd9e43d4a2e","toSide":"top"},
+		{"id":"cb5fcaaa8a9d1646","fromNode":"c68e5b6d33191cc3","fromSide":"bottom","toNode":"801228f6cdcc7752","toSide":"top"},
+		{"id":"d0fb505cb9232d87","fromNode":"278108f71e080470","fromSide":"bottom","toNode":"d2b5a99dcca0995f","toSide":"top"},
+		{"id":"c3cb1b16c7cc789d","fromNode":"278108f71e080470","fromSide":"bottom","toNode":"0b7c30b56e86faac","toSide":"top"},
+		{"id":"b5f0075c9923d2a2","fromNode":"caeb75ba0168b16f","fromSide":"bottom","toNode":"e6ef1bb0ea9fe19a","toSide":"top"},
+		{"id":"0e3e82fd555723d9","fromNode":"caeb75ba0168b16f","fromSide":"bottom","toNode":"ec00154dc6f268b5","toSide":"top"}
+	]
+}
