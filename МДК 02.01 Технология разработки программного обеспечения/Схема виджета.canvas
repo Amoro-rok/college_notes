@@ -1,0 +1,13 @@
+{
+	"nodes":[
+		{"id":"e455eaa2ab4a7c67","x":-125,"y":-30,"width":92,"height":60,"type":"text","text":"Object"},
+		{"id":"7fe8d5b376ecac80","x":20,"y":-30,"width":97,"height":60,"type":"text","text":"Widget"},
+		{"id":"ebf509497ce3266a","x":160,"y":-30,"width":151,"height":60,"type":"text","text":"AbstractButton"},
+		{"id":"995187e4309deb73","x":360,"y":-30,"width":127,"height":60,"type":"text","text":"PushButton"}
+	],
+	"edges":[
+		{"id":"e5b7619bd28e589f","fromNode":"e455eaa2ab4a7c67","fromSide":"right","toNode":"7fe8d5b376ecac80","toSide":"left"},
+		{"id":"8423bc4eb475714d","fromNode":"7fe8d5b376ecac80","fromSide":"right","toNode":"ebf509497ce3266a","toSide":"left"},
+		{"id":"353941ed7795cc0f","fromNode":"ebf509497ce3266a","fromSide":"right","toNode":"995187e4309deb73","toSide":"left"}
+	]
+}
