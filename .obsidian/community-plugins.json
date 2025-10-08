@@ -1,4 +1,5 @@
 [
   "latex-truth-table-generator",
-  "highlightr-plugin"
+  "highlightr-plugin",
+  "github-sync"
 ]
